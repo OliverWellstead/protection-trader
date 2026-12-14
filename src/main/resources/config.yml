@@ -1,0 +1,12 @@
+# Protection Trader settings.
+
+trade:
+  # Number of diamond stacks the trade costs. 2 = 2 stacks = 128 diamonds.
+  diamond-stacks: 2
+  # Level of the Protection enchantment on the book.
+  book-level: 6
+  # How many times the trade can be used before the villager restocks.
+  max-uses: 100000
+
+# Radius in blocks used by /protvillager remove.
+remove-radius: 10

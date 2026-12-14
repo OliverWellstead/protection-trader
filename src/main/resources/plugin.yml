@@ -1,0 +1,20 @@
+name: ProtectionTrader
+version: 1.1.0
+main: com.oliverwellstead.protectiontrader.ProtectionTraderPlugin
+api-version: '26.3'
+description: Adds a villager that trades 2 stacks of diamonds for a Protection 6 book.
+author: oliverwellstead
+website: https://github.com/OliverWellstead/protection-trader
+commands:
+  protvillager:
+    description: Spawn, remove or check the Protection 6 trader villager.
+    usage: /protvillager <spawn|remove|status|reload>
+    aliases: [pvt]
+    permission: protectiontrader.command
+permissions:
+  protectiontrader.command:
+    description: Use /protvillager spawn, remove and status.
+    default: op
+  protectiontrader.reload:
+    description: Reload the ProtectionTrader config.
+    default: op
