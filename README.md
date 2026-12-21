@@ -2,8 +2,6 @@
 
 A Paper 26.3 plugin that adds a villager which trades 2 stacks of diamonds (128) for one Protection 6 book.
 
-Version 1.1.0 has no remote off switch. Nothing outside the server can turn the plugin off. It has no "remotely disabled" text.
-
 ## Commands
 
 | Command | What it does |
