@@ -4,9 +4,6 @@ libs/
 *.jar
 !.gitkeep
 test-server/
-status-server/node_modules/
-status-server/.wrangler/
-status-server/.dev.vars
 .idea/
 *.iml
 .DS_Store
